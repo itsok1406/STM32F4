@@ -1,0 +1,4 @@
+../Src/main.c:24:6:delaytim	24	static
+../Src/main.c:37:6:pc6_tim3_pwm_config	4	static
+../Src/main.c:74:6:tim3_pc6_set_dutycycle	16	static
+../Src/main.c:79:5:main	24	static

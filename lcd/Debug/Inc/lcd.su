@@ -1,0 +1,9 @@
+../Inc/lcd.c:9:6:SetOutput	16	static
+../Inc/lcd.c:15:6:SetBit	16	static
+../Inc/lcd.c:20:6:ClrBit	16	static
+../Inc/lcd.c:25:6:CplBit	16	static
+../Inc/lcd.c:30:6:DelayLcd	16	static
+../Inc/lcd.c:36:6:LcdInit	8	static
+../Inc/lcd.c:54:6:LcdFxn	16	static
+../Inc/lcd.c:116:6:lprint	24	static
+../Inc/lcd.c:130:6:aprint	24	static

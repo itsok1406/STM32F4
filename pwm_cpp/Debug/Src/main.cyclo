@@ -1,0 +1,3 @@
+../Src/main.cpp:8:7:void pwm::pc6_tim3_pwm_config()	2
+../Src/main.cpp:37:7:void pwm::tim3_pc6_set_dutycycle(uint32_t, uint32_t, uint8_t)	1
+../Src/main.cpp:43:5:int main()	5

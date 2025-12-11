@@ -1,0 +1,4 @@
+../Src/main.c:32:6:delay_func	2
+../Src/main.c:37:6:toggle_buzzer	2
+../Src/main.c:46:6:play_birthday_tune	2
+../Src/main.c:66:5:main	1
